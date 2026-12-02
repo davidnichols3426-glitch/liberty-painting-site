@@ -8,7 +8,7 @@ description: "As another year draws to a close in Bentonville, Rogers,
 image: https://www.libertypaintingnwa.net/assets/uploads/img_5862.jpeg
 imageAlt: Cabinet re-staining in Rogers AR by Liberty Painting Specialists
 readTime: ""
-published: true
+published: false
 ---
 # Wrapping Up the Year: Painting Reflections & 2027 Color Trends in Northwest Arkansas
 
